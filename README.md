@@ -1,3 +1,7 @@
+# Archived
+
+This project has a lot of issues, including performance and security. I do not have the time or energy to maintain it in its current state. In the future, I may come back to this idea in a renewed codebase or project.
+
 <br />
 
 <div align="center">
